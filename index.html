@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orwenard Quilo — Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Orwenard Quilo</div>
+  <nav>
+    <a href="#home" data-v="home">Home</a>
+    <a href="#about" data-v="about">About</a>
+    <a href="#gallery" data-v="gallery">Gallery</a>
+    <a href="#achievement" data-v="achievement">Achievement</a>
+  </nav>
+</header>
+<main>
+  <section id="home">
+    <h1>Hi, I’m Orwenard Quilo.<br>I make things worth looking at.</h1>
+    <div class="info-card">
+      <div class="info-head">
+        <p class="info-hello">Hello guys, I’m</p>
+        <h2 class="info-name">Orwenard Quilo</h2>
+        <ul class="chips">
+          <li>Orwin</li>
+          <li>Orwe</li>
+          <li>Ward</li>
+        </ul>
+      </div>
+      <div class="info-grid">
+        <div class="info-tile">
+          <span class="info-label">Based in</span>
+          <strong>Urdaneta City, Pangasinan, Philippines</strong>
+        </div>
+        <div class="info-tile">
+          <span class="info-label">Local time</span>
+          <strong class="info-time"><span class="dot"></span><span id="local-time">--</span></strong>
+        </div>
+        <div class="info-tile wide">
+          <span class="info-label">Studying</span>
+          <strong>BSIT, Urdaneta City University</strong>
+        </div>
+        <div class="info-tile wide">
+          <span class="info-label">Interests</span>
+          <ul class="chips chips-dark">
+            <li>Motorcycles</li>
+            <li>Drag Racing</li>
+            <li>Cooking</li>
+            <li>Technology</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <a class="btn" href="#gallery">Look at My Gallery</a>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <div class="avatar">
+        <!-- Put your photo link or file name in src, e.g. "me.jpg" or "https://..." -->
+        <img src="owen1.jpg" alt="Photo of Orwenard Quilo" onerror="this.remove()">
+      </div>
+      <div>
+        <p>I am a BSIT student who loves technology, motorcyle, and learning new things. I am focused on improving my skills in programming and web development while working toward my future goals.</p>
+        <p>orwenardquilo6@gmail.com</p>
+        <ul class="skills"><li>Badminton</li><li>Public Speaking</li><li>Leadership</li><li>Teamwork</li><li>Mechanic</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <!-- Change src to your photo file name or link, and the text in <span> to your caption -->
+      <div class="tile" style="--a:#c2410c;--b:#f59e0b"><img src="wenard.jpg" alt="Project One" onerror="this.remove()"><span>Rides in Malico</span></div>
+      <div class="tile" style="--a:#0f766e;--b:#38bdf8"><img src="wenard2.jpg" alt="Project Two" onerror="this.remove()"><span>With my Friends</span></div>
+      <div class="tile" style="--a:#7c3aed;--b:#ec4899"><img src="wenard3.jpg" alt="Project Three" onerror="this.remove()"><span>First Friends in Face to Face</span></div>
+      <div class="tile" style="--a:#1d4ed8;--b:#22d3ee"><img src="wenard4.jpg" alt="Project Four" onerror="this.remove()"><span>My first Circle Friends</span></div>
+      <div class="tile" style="--a:#be123c;--b:#fb923c"><img src="wenard5.jpg" alt="Project Five" onerror="this.remove()"><span>With My Dawgs</span></div>
+      <div class="tile" style="--a:#15803d;--b:#a3e635"><img src="wenard6.jpg" alt="Project Six" onerror="this.remove()"><span>With my Doggies</span></div>
+    </div>
+  </section>
+
+  <section id="achievement">
+    <h2>Achievement</h2>
+    <ul class="achievement-list" id="achievement-list">
+      <!-- Change src to your certificate/photo file name or link -->
+      <li class="achievement">
+        <span class="achievement-num">01</span>
+        <img src="achievement1.jpg" alt="Introduction to AI Literacy and Responsible Use" onerror="this.remove()">
+        <h3>Introduction to AI Literacy and Responsible Use</h3>
+      </li>
+      <li class="achievement">
+        <span class="achievement-num">02</span>
+        <img src="achievement2.jpg" alt="Scout Leader of BSP" onerror="this.remove()">
+        <h3>Scout Leader of BSP</h3>
+      </li>
+      <li class="achievement">
+        <span class="achievement-num">03</span>
+        <img src="achievement3.jpg" alt="Best Work Immersion" onerror="this.remove()">
+        <h3>Best Work Immersion</h3>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer>© Orwenard Quilo</footer>
+<script src="script.js"></script>
+</body>
+</html>
