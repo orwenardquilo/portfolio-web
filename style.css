@@ -148,17 +148,6 @@ nav a.active {
   margin-top: 0;
 }
 
-.btn-outline {
-  border: 2px solid var(--accent);
-  background: transparent;
-  color: var(--accent);
-}
-
-.btn-outline:hover {
-  background: var(--accent);
-  color: #fff;
-}
-
 /* Info card (Home) */
 .info-card {
   --card-bg: #d9cba3;
